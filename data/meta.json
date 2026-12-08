@@ -117,5 +117,5 @@
   "weapons": 76,
   "collections": 97
  },
- "game_build": "ClientVersion=2000951\nServerVersion=2000951\nPatchVersion=1.42.0.1\nProductName=cs2\nappID=730\nServerAppID=2347773\nSourceRevision=11288028\nVersionDate=Nov 30 2026\nVersionTime=15:35:46\n"
+ "game_build": "ClientVersion=2000952\nServerVersion=2000952\nPatchVersion=1.42.0.1\nProductName=cs2\nappID=730\nServerAppID=2347773\nSourceRevision=11314713\nVersionDate=Dec 07 2026\nVersionTime=13:47:54\n"
 }
