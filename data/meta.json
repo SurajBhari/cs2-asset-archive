@@ -104,18 +104,18 @@
  },
  "counts": {
   "skins": 2248,
-  "stickers": 12335,
+  "stickers": 12355,
   "patches": 112,
   "graffiti": 147,
   "charms": 143,
   "music": 110,
   "agents": 63,
-  "containers": 847,
-  "collectibles": 650,
+  "containers": 848,
+  "collectibles": 656,
   "tools": 49,
   "keys": 47,
   "weapons": 76,
   "collections": 97
  },
- "game_build": "ClientVersion=2000952\nServerVersion=2000952\nPatchVersion=1.42.0.1\nProductName=cs2\nappID=730\nServerAppID=2347773\nSourceRevision=11314713\nVersionDate=Dec 07 2026\nVersionTime=13:47:54\n"
+ "game_build": "ClientVersion=2000954\nServerVersion=2000954\nPatchVersion=1.42.0.2\nProductName=cs2\nappID=730\nServerAppID=2347773\nSourceRevision=11344699\nVersionDate=Dec 15 2026\nVersionTime=14:04:04\n"
 }
